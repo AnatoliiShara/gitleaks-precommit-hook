@@ -1,0 +1,15 @@
+# Backup files
+*.backup
+*.bak
+
+# Temporary files
+/tmp/
+.DS_Store
+
+# Local test files
+test-secret.txt
+test.txt
+
+# IDE files
+.vscode/
+.idea/
