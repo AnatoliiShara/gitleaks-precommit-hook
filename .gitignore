@@ -1,15 +1,7 @@
-# Backup files
-*.backup
-*.bak
+# Test files with secrets
+**/test-secret*
+test-*.txt
 
 # Temporary files
-/tmp/
+*.tmp
 .DS_Store
-
-# Local test files
-test-secret.txt
-test.txt
-
-# IDE files
-.vscode/
-.idea/
